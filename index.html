@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Healthcare</title>
+</head>
+<body>
+     <header>
+        <nav>
+            <section class="container flex justify-between mx-w-[1560px] mx-auto mt-[10px] p-5">
+                <div>
+                    <img src="banner/logo/pictures/medical.png" alt="">
+                </div>
+                <div class="space-x-3">
+                    <a href="">Home</a>
+                    <a href="">Doctors</a>
+                    <a href="">Services</a>
+                    <a href="">About US</a>
+                </div>
+                <button class="bg-[#2563EB] px-10 rounded-2xl text-white cursor-pointer">sign up</button>
+            </section>
+            <section>
+                <div class="relative">
+                    <img src="/Banner-logo/bg-banner.png" alt="" class="opacity-50 relative">
+                    <div class="absolute inset-0 mt-[50px] mx-w-[1560px] container mx-auto">
+                        <div class="text-center text-[54px] font-bold">
+                            <h1>Find Healthcare Services Near <br> You</h1>
+                        </div>
+                        <div class="text-center">
+                            <p>Locate pharmacies, hospitals and medical services in your area. Book appointments and order medicines online.</p>
+                        </div>
+                        <!-- search bar and location -->
+                        <div class="">
+                            <div class="flex justify-center mt-[50px] space-x-3 p-3">
+                                <div class="flex cursor-text items-center space-x-2 bg-white p-2 rounded-sm shadow-md w-[500px]">
+                                    <img src="/Banner-logo/search icon.png" alt="">
+                                    <input 
+                                    type="text" 
+                                    placeholder="Search for medicines or healthcare services"
+                                    class="ml-2 flex-grow outline-none text-gray-700">
+                                </div>
+                                <button class="flex cursor-pointer space-x-2 bg-white p-2 w-[121px] rounded-sm items-center">
+                                    <img src="/Banner-logo/location icon.png" alt="">
+                                    <span>location</span>
+                                </button>
+
+                            </div>
+                        </div>
+                        <!-- scroll bar -->
+                         <div class="flex space-x-5 mt-[50px]">
+                            <div class="h-[165px] w-[375px] bg-white p-3 rounded-2xl">
+                                <img src="4-scroll/scroll pic (4).png" alt="">
+                                <div>
+                                    <h3 class="font-bold">Find Medicine</h3>
+                                    <p class="text-[12px]">Search and order medicines from nearby pharmacies</p>
+                                </div>
+                            </div>
+                            <div class="h-[165px] w-[375px] bg-white p-3 rounded-2xl">
+                                <img src="4-scroll/scroll pic (3).png" alt="">
+                                <div>
+                                    <h3 class="font-bold">Book Appointments</h3>
+                                    <p class="text-[12px]">Search and order medicines from nearby pharmacies</p>
+                                </div>
+                            </div>
+                            <div class="h-[165px] w-[375px] bg-white p-3 rounded-2xl">
+                                <img src="4-scroll/scroll pic (2).png" alt="">
+                                <div>
+                                    <h3 class="font-bold">24/7 Support</h3>
+                                    <p class="text-[12px]">Search and order medicines from nearby pharmacies</p>
+                                </div>
+                            </div>
+                            <div class="h-[165px] w-[375px] bg-white p-3 rounded-2xl">
+                                <img src="4-scroll/scroll pic (1).png" alt="">
+                                <div>
+                                    <h3 class="font-bold">Emergency Services</h3>
+                                    <p class="text-[12px]" >Search and order medicines from nearby pharmacies</p>
+                                </div>
+                            </div>
+                         </div>
+
+                         <div class="flex justify-center mt-4 space-x-2">
+                             <span class="w-5 h-3 bg-blue-500 rounded-full cursor-pointer"></span>
+                             <span class="w-5 h-3 bg-blue-300 rounded-full cursor-pointer"></span>
+                             <span class="w-5 h-3 bg-gray-300 rounded-full cursor-pointer"></span>
+                             <span class="w-5 h-3 bg-gray-300 rounded-full cursor-pointer"></span>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="ml-[180px] mt-[75px] p-5">
+                <div class="space-y-5  h-[91px] w-[567px] p-2">
+                    <h3>Populer Services</h3>
+                    <div class="flex space-x-20">
+                        <p class="flex gap-[1px]"><img src="Popular Services icon/Popular Services (2).png" alt="">Doctors</p>
+                        <p class="flex gap-[1px]"><img src="Popular Services icon/Popular Services (3).png" alt="">Pharmacies</p>
+                        <p class="flex gap-[1px]"><img src="Popular Services icon/Popular Services (4).png" alt="">Hospitals</p>
+                        <p class="flex gap-[1px]"><img src="Popular Services icon/Popular Services (1).png" alt="">Emergency</p>
+                    </div>
+                </div>
+            </section>
+        </nav>
+     </header>
+
+
+     <main>
+        <section>
+            <section class="mt-[140px]">
+                <div class="mx-w-[1560px] justify-between mx-auto flex container">
+                    <h3 class="font-bold">Top Doctors</h3>
+                    <div class="flex gap-x-3">
+                        <img src="arrow/arrow  (1).png" alt="">
+                        <img src="arrow/arrow  (2).png" alt="">
+                    </div>
+                </div>
+            </section>
+
+            <section class="flex mx-w-[1560px] container mt-[45px] space-x-[20px] mx-auto">
+                <div class="h-[521px] w-[375px]">
+                <img src="top doctor's/Top Doctors (1).png" alt="">
+                <div class="space-y-1 p-3 border-b-1 border-r-1 border-l-1 border-gray-300 rounded-b-lg">
+                    <h4 class="font-bold">Dr. Sarah Wilson</h4>
+                    <p>Cardiologist</p>
+                    <div class="flex space-x-3">
+                        <button class="text-[#FACC15]">&#9734;</button>
+                        <p>4.9</p>
+                        <p>(127  reviews)</p>
+                    </div>
+                    <p>15+ years experience</p>
+                    <div class="space-x-3 flex">
+                        <div>
+                            <button class="bg-[#2563EB] flex h-[40px] w-[185px] rounded-md p-1 space-x-4 justify-center">
+                                <img src="/Banner and logo/top doctor's/icon's/jamela icon.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="my-auto text-[12px] text-white">Book now</p>
+                            </button>
+                        </div>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (3).png" alt=""></button>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (1).png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+             <div class="h-[521px] w-[375px]">
+                <img src="top doctor's/Top Doctors (2).png" alt="">
+                <div class="space-y-1 p-3 border-b-1 border-r-1 border-l-1 border-gray-300 rounded-b-lg">
+                    <h4 class="font-bold">Dr. Sarah Wilson</h4>
+                    <p>Cardiologist</p>
+                    <div class="flex space-x-3">
+                        <button class="text-[#FACC15]">&#9734;</button>
+                        <p>4.9</p>
+                        <p>(127  reviews)</p>
+                    </div>
+                    <p>15+ years experience</p>
+                    <div class="space-x-3 flex">
+                        <div>
+                            <button class="bg-[#2563EB] flex h-[40px] w-[185px] rounded-md p-1 space-x-4 justify-center">
+                                <img src="/Banner and logo/top doctor's/icon's/jamela icon.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="my-auto text-[12px] text-white">Book now</p>
+                            </button>
+                        </div>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (3).png" alt=""></button>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (1).png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+             <div class="h-[521px] w-[375px]">
+                <img src="top doctor's/Top Doctors (3).png" alt="">
+                <div class="space-y-1 p-3 border-b-1 border-r-1 border-l-1 border-gray-300 rounded-b-lg">
+                    <h4 class="font-bold">Dr. Sarah Wilson</h4>
+                    <p>Cardiologist</p>
+                    <div class="flex space-x-3">
+                        <button class="text-[#FACC15]">&#9734;</button>
+                        <p>4.9</p>
+                        <p>(127  reviews)</p>
+                    </div>
+                    <p>15+ years experience</p>
+                    <div class="space-x-3 flex">
+                        <div>
+                            <button class="bg-[#2563EB] flex h-[40px] w-[185px] rounded-md p-1 space-x-4 justify-center">
+                                <img src="/Banner and logo/top doctor's/icon's/jamela icon.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="my-auto text-[12px] text-white">Book now</p>
+                            </button>
+                        </div>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (3).png" alt=""></button>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (1).png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+             <div class="h-[521px] w-[375px]">
+                <img src="top doctor's/Top Doctors (4).png" alt="">
+                <div class="space-y-1 p-3 border-b-1 border-r-1 border-l-1 border-gray-300 rounded-b-lg">
+                    <h4 class="font-bold">Dr. Sarah Wilson</h4>
+                    <p>Cardiologist</p>
+                    <div class="flex space-x-3">
+                        <button class="text-[#FACC15]">&#9734;</button>
+                        <p>4.9</p>
+                        <p>(127  reviews)</p>
+                    </div>
+                    <p>15+ years experience</p>
+                    <div class="space-x-3 flex">
+                        <div>
+                            <button class="bg-[#2563EB] flex h-[40px] w-[185px] rounded-md p-1 space-x-4 justify-center">
+                                <img src="/Banner and logo/top doctor's/icon's/jamela icon.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="my-auto text-[12px] text-white">Book now</p>
+                            </button>
+                        </div>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (3).png" alt=""></button>
+                        <button><img src="top doctor's/icon's/top doctor's icon's (1).png" alt=""></button>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+            <section>
+                  <div class="mx-w-[1560px] justify-between mx-auto flex container">
+                    <h3 class="font-bold">Top Pharmacy</h3>
+                    <div class="flex gap-x-3">
+                        <img src="arrow/arrow  (1).png" alt="">
+                        <img src="arrow/arrow  (2).png" alt="">
+                    </div>
+                </div>
+            </section>
+            <section class="flex mx-w-[1560px] container mt-[45px] space-x-[20px] mx-auto">
+                <div class="flex">
+                     <div class="flex space-x-[20px] shadow-lg h-[142px] w-[375px] p-[10px]">
+                        <img src="top pharmacy/top pharmacy (1).png" alt="" class="rounded-md">
+                        <div class="space-y-[5px]">
+                            <h3 class="font-bold">LifeCare Pharmacy</h3>
+                            <p>24/7 Pharmacy</p>
+                            <div class="flex space-x-2">
+                                <img src="top pharmacy/icon's/duration.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p>0.8 miles away</p>
+                                <img src="top pharmacy/icon's/clock.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="text-[#15803D]">Open</p>
+                            </div>
+                            <div class="space-x-3">
+                                <button class="bg-[#2563EB] h-[30px] w-[100px] text-white rounded-lg">Call Now</button>
+                                <button><img src="top pharmacy/icon's/massage.png" alt=""></button>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="flex space-x-[20px] shadow-lg h-[142px] w-[375px] p-[10px]">
+                        <img src="top pharmacy/top pharmacy (2).png" alt="" class="rounded-md">
+                        <div class="space-y-[5px]">
+                            <h3 class="font-bold">LifeCare Pharmacy</h3>
+                            <p>24/7 Pharmacy</p>
+                            <div class="flex space-x-2">
+                                <img src="top pharmacy/icon's/duration.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p>0.8 miles away</p>
+                                <img src="top pharmacy/icon's/clock.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="text-[#15803D]">Open</p>
+                            </div>
+                            <div class="space-x-3">
+                                <button class="bg-[#2563EB] h-[30px] w-[100px] text-white rounded-lg">Call Now</button>
+                                <button><img src="top pharmacy/icon's/massage.png" alt=""></button>
+                            </div>
+                        </div>
+                    </div>
+                 <div class="flex space-x-[20px] shadow-lg h-[142px] w-[375px] p-[10px]">
+                        <img src="top pharmacy/top pharmacy (3).png" alt="" class="rounded-md">
+                        <div class="space-y-[5px]">
+                            <h3 class="font-bold">LifeCare Pharmacy</h3>
+                            <p>24/7 Pharmacy</p>
+                            <div class="flex space-x-2">
+                                <img src="top pharmacy/icon's/duration.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p>0.8 miles away</p>
+                                <img src="top pharmacy/icon's/clock.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="text-[#15803D]">Open</p>
+                            </div>
+                            <div class="space-x-3">
+                                <button class="bg-[#2563EB] h-[30px] w-[100px] text-white rounded-lg">Call Now</button>
+                                <button><img src="top pharmacy/icon's/massage.png" alt=""></button>
+                            </div>
+                        </div>
+                    </div>
+                  <div class="flex space-x-[20px] shadow-lg h-[142px] w-[375px] p-[10px]">
+                        <img src="top pharmacy/top pharmacy (4).png" alt="" class="rounded-md">
+                        <div class="space-y-[5px]">
+                            <h3 class="font-bold">LifeCare Pharmacy</h3>
+                            <p>24/7 Pharmacy</p>
+                            <div class="flex space-x-2">
+                                <img src="top pharmacy/icon's/duration.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p>0.8 miles away</p>
+                                <img src="top pharmacy/icon's/clock.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                <p class="text-[#15803D]">Open</p>
+                            </div>
+                            <div class="space-x-3">
+                                <button class="bg-[#2563EB] h-[30px] w-[100px] text-white rounded-lg">Call Now</button>
+                                <button><img src="top pharmacy/icon's/massage.png" alt=""></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <section>
+            <section>
+                  <div class="mx-w-[1560px] justify-between mx-auto flex container">
+                    <h3 class="font-bold">Leading Hospitals</h3>
+                    <div class="flex gap-x-3">
+                        <img src="arrow/arrow  (1).png" alt="">
+                        <img src="arrow/arrow  (2).png" alt="">
+                    </div>
+                </div>
+            </section>
+            <section class=" flex mx-w-[1560] container mt-[45px] space-x-20 mx-auto">
+                         <div class="h-[645px] w-[506.67px] border border-gray-200 rounded-lg">
+                            <div class="relative inline-block">
+                                <img src="Leading Hospitals/Leading Hospitals (1).png" alt="">
+                                <div class="absolute top-2 right-2 bg-green-500 text-white px-3 py-1 rounded-full font-bold text-sm">
+                                    24/7 Open
+                                </div>
+                            </div>
+                            <div class="p-[20px] space-y-8">
+                                <div class="space-y-[5px]">
+                                    <h4 class="font-bold">Metropolitan General Hospital</h4>
+                                    <p class="text-[14px]">Multi-Specialty</p>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/location.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">Downtown Medical District</p>
+                                    </div>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/bad.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">450 beds</p>
+                                    </div>
+                                </div>
+                                <hr class="opacity-10">
+                                <div class="space-y-[15px]">
+                                    <h4 class="text-[14px] font-bold">Key Specialties</h4>
+                                    <div class="flex space-x-[10px]">
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Emergency Care</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Surgery</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Cardiology</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Neurology</p>
+                                    </div>
+                                    <div class="flex space-x-[15px]">
+                                        <button class="bg-[#2563EB] h-[41px] w-[325px] text-white rounded-lg">Book Appointment</button>
+                                        <img src="Leading Hospitals/icon's/massage.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                        <img src="Leading Hospitals/icon's/call.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="h-[645px] w-[506.67px] border border-gray-200 rounded-lg">
+                            <div class="relative inline-block">
+                                <img src="Leading Hospitals/Leading Hospitals (2).png" alt="">
+                                <div class="absolute top-2 right-2 bg-green-500 text-white px-3 py-1 rounded-full font-bold text-sm">
+                                    24/7 Open
+                                </div>
+                            </div>
+                            <div class="p-[20px] space-y-8">
+                                <div class="space-y-[5px]">
+                                    <h4 class="font-bold">Metropolitan General Hospital</h4>
+                                    <p class="text-[14px]">Multi-Specialty</p>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/location.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">Downtown Medical District</p>
+                                    </div>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/bad.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">450 beds</p>
+                                    </div>
+                                </div>
+                                <hr class="opacity-10">
+                                <div class="space-y-[15px]">
+                                    <h4 class="text-[14px] font-bold">Key Specialties</h4>
+                                    <div class="flex space-x-[10px]">
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Emergency Care</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Surgery</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Cardiology</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Neurology</p>
+                                    </div>
+                                    <div class="flex space-x-[15px]">
+                                        <button class="bg-[#2563EB] h-[41px] w-[325px] text-white rounded-lg">Book Appointment</button>
+                                        <img src="Leading Hospitals/icon's/massage.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                        <img src="Leading Hospitals/icon's/call.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="h-[645px] w-[506.67px] border border-gray-200 rounded-lg">
+                            <div class="relative inline-block">
+                                <img src="Leading Hospitals/Leading Hospitals (3).png" alt="">
+                                <div class="absolute top-2 right-2 bg-green-500 text-white px-3 py-1 rounded-full font-bold text-sm">
+                                    24/7 Open
+                                </div>
+                            </div>
+                            <div class="p-[20px] space-y-8">
+                                <div class="space-y-[5px]">
+                                    <h4 class="font-bold">Metropolitan General Hospital</h4>
+                                    <p class="text-[14px]">Multi-Specialty</p>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/location.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">Downtown Medical District</p>
+                                    </div>
+                                    <div class="flex space-x-[8px]">
+                                        <img src="Leading Hospitals/icon's/bad.png" alt="" class="h-[16px] w-[16px] my-auto">
+                                        <p class="text-[12px]">450 beds</p>
+                                    </div>
+                                </div>
+                                <hr class="opacity-10">
+                                <div class="space-y-[15px]">
+                                    <h4 class="text-[14px] font-bold">Key Specialties</h4>
+                                    <div class="flex space-x-[10px]">
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Emergency Care</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Surgery</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Cardiology</p>
+                                        <p class="bg-[#EFF6FF] text-center rounded-lg h-[29px] w-[124px] text-[#2563EB]  text-[12px] my-auto">Neurology</p>
+                                    </div>
+                                    <div class="flex space-x-[15px]">
+                                        <button class="bg-[#2563EB] h-[41px] w-[325px] text-white rounded-lg">Book Appointment</button>
+                                        <img src="Leading Hospitals/icon's/massage.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                        <img src="Leading Hospitals/icon's/call.png" alt="" class="h-[30px] w-[30px] border border-gray-300 p-[2px] rounded-sm my-auto">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            </section>
+        </section>
+
+        <section>
+            <section>
+                <div>
+                    <div class="h-[645px] w-full bg-red-100 mt-[141px] pl-[180px]">
+                        <div class="pt-[74px] flex  mx-w-[1560px] container mx-auto space-x-2">
+                            <img src="last part/!.png" alt="" class="h-[30px] w-[30px]">
+                            <p class="font-bold ">Emergency Services</p>
+                        </div>
+                        <div class="flex mx-w-[1560px] container mx-auto space-x-[20px]">
+                            
+                            <div class="w-[375px] h-[197px] bg-[#FFFFFF] pl-[10px] rounded-lg mt-[45px] pt-[15px]">
+                                <img src="last part/call.png" alt="">
+                                <h4 class="font-bold">Emergency Helpline</h4>
+                                <p class="text-[13px]">24/7 emergency support and ambulance service</p>
+                                <button class="flex h-[44px] w-[342px] bg-[#DC2626] rounded-lg justify-center pt-[10px] space-x-2 text-white mt-[18px]">
+                                    <img src="last part/Vector.png" alt="" class="h-[16px] w-[16px] mt-[5px]">
+                                    <p>Call 999</p>
+                                </button>
+                            </div>
+
+                            <div class="w-[375px] h-[197px] bg-[#FFFFFF] pl-[10px] rounded-lg mt-[45px] pt-[15px]">
+                                <img src="last part/truck.png" alt="">
+                                <h4 class="font-bold">Ambulance Service</h4>
+                                <p class="text-[13px]">24/7 emergency support and ambulance service</p>
+                                <button class="flex h-[44px] w-[342px] bg-[#DC2626] rounded-lg justify-center pt-[10px] space-x-2 text-white mt-[18px]">
+                                    <img src="last part/Vector.png" alt="" class="h-[16px] w-[16px] mt-[5px]">
+                                    <p>Call 999</p>
+                                </button>
+                            </div>
+
+                            <div class="w-[375px] h-[197px] bg-[#FFFFFF] pl-[10px] rounded-lg mt-[45px] pt-[15px]">
+                                <img src="last part/medicine.png" alt="">
+                                <h4 class="font-bold">First aid guide</h4>
+                                <p class="text-[13px]">24/7 emergency support and ambulance service</p>
+                                <button class="flex h-[44px] w-[342px] bg-[#DC2626] rounded-lg justify-center pt-[10px] space-x-2 text-white mt-[18px]">
+                                    <img src="last part/Vector.png" alt="" class="h-[16px] w-[16px] mt-[5px]">
+                                    <p>Call 999</p>
+                                </button>
+                            </div>
+
+                            <div class="w-[375px] h-[197px] bg-[#FFFFFF] pl-[10px] rounded-lg mt-[45px] pt-[15px]">
+                                <img src="last part/building.png" alt="">
+                                <h4 class="font-bold">Medicial Emergency Service</h4>
+                                <p class="text-[13px]">24/7 emergency support and ambulance service</p>
+                                <button class="flex h-[44px] w-[342px] bg-[#DC2626] rounded-lg justify-center pt-[10px] space-x-2 text-white mt-[18px]">
+                                    <img src="last part/Vector.png" alt="" class="h-[16px] w-[16px] mt-[5px]">
+                                    <p>Call 999</p>
+                                </button>
+                            </div>
+
+                        </div>
+                         <div class="h-[250px] w-[1538px] bg-[#FFFFFF] rounded-lg ml-[95px]">
+                            <h1 class="font-bold mt-[30px] pt-[40px] pl-[15px]">Nearby Emergency Facilities </h1>
+                            <div class="mt-[30px] flex justify-center space-x-[19px]">
+                                <div class="h-[100px] w-[365px] border rounded-lg border-gray-200">
+                                    <div class= "my-auto">
+                                        <h3 class="font-bold mx-[15px]">City Emergency Hospital</h3>
+                                        <div class="mx-[15px]">
+                                            <p class="text-[12px]">Distance: 0.8 miles</p>
+                                            <p class="text-[12px]">Wait time: 5-10 mins</p>
+                                        </div>
+                                        <div class="flex justify-between mx-[15px]">
+                                            <p class="text-[#15803D]">Available</p>
+                                            <button class="bg-[#DC2626] text-[#FFFFFF] px-2 py-1 rounded-lg">
+                                                <p>Get Directions</p>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="h-[100px] w-[365px] border rounded-lg border-gray-200">
+                                    <div class= "my-auto">
+                                        <h3 class="font-bold mx-[15px]">City Emergency Hospital</h3>
+                                        <div class="mx-[15px]">
+                                            <p class="text-[12px]">Distance: 0.8 miles</p>
+                                            <p class="text-[12px]">Wait time: 5-10 mins</p>
+                                        </div>
+                                        <div class="flex justify-between mx-[15px]">
+                                            <p class="text-[#15803D]">Available</p>
+                                            <button class="bg-[#DC2626] text-[#FFFFFF] px-2 py-1 rounded-lg">
+                                                <p>Get Directions</p>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="h-[100px] w-[365px] border rounded-lg border-gray-200">
+                                    <div class= "my-auto">
+                                        <h3 class="font-bold mx-[15px]">City Emergency Hospital</h3>
+                                        <div class="mx-[15px]">
+                                            <p class="text-[12px]">Distance: 0.8 miles</p>
+                                            <p class="text-[12px]">Wait time: 5-10 mins</p>
+                                        </div>
+                                        <div class="flex justify-between mx-[15px]">
+                                            <p class="text-[#15803D]">Available</p>
+                                            <button class="bg-[#DC2626] text-[#FFFFFF] px-2 py-1 rounded-lg">
+                                                <p>Get Directions</p>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="h-[100px] w-[365px] border rounded-lg border-gray-200">
+                                    <div class= "my-auto">
+                                        <h3 class="font-bold mx-[15px]">City Emergency Hospital</h3>
+                                        <div class="mx-[15px]">
+                                            <p class="text-[12px]">Distance: 0.8 miles</p>
+                                            <p class="text-[12px]">Wait time: 5-10 mins</p>
+                                        </div>
+                                        <div class="flex justify-between mx-[15px]">
+                                            <p class="text-[#15803D]">Available</p>
+                                            <button class="bg-[#DC2626] text-[#FFFFFF] px-2 py-1 rounded-lg">
+                                                <p>Get Directions</p>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+         <section>
+            <section class="h-[424px] w-full bg-[#FFFFFF] mt-[147px]">
+                <div class="text-center font-bold">
+                    <h3 class="text-[22px]">How It Works</h3>
+                    <p class="text-[12px]">Simple steps to access healthcare services</p>
+                </div>
+                <div class="flex justify-center space-x-[75px]">
+                    <div class="h-[121] w-[252px] text-center mt-[45px] space-y-[18px]">
+                        <img src="how it work/search.png" class="mx-auto h-[32px] w-[32px]">
+                        <h5 class="text-[16px]">Search</h5>
+                        <p class="text-[12px]">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="h-[121] w-[252px] text-center mt-[45px] space-y-[18px]">
+                        <img src="how it work/location.png" class="mx-auto h-[32px] w-[32px]">
+                        <h5 class="text-[16px]">Locate</h5>
+                        <p class="text-[12px]">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="h-[121] w-[252px] text-center mt-[45px] space-y-[18px]">
+                        <img src="how it work/calender.png" class="mx-auto h-[32px] w-[32px]">
+                        <h5 class="text-[16px]">Booked</h5>
+                        <p class="text-[12px]">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="h-[121] w-[252px] text-center mt-[45px] space-y-[18px]">
+                        <img src="how it work/medic.png" class="mx-auto h-[32px] w-[32px]">
+                        <h5 class="text-[16px]">Emergency</h5>
+                        <p class="text-[12px]">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="h-[121] w-[252px] text-center mt-[45px] space-y-[18px]">
+                        <img src="how it work/car.png" class="mx-auto h-[32px] w-[32px]">
+                        <h5 class="text-[16px]">Delivery</h5>
+                        <p class="text-[12px]">Find medical services or medicines near you </p>
+                    </div>
+                </div>
+            </section>
+        </section>
+         <section>
+            <section class="">
+                <div class="text-center">
+                    <h2 class="text-[#111827] text-[22px] font-bold">What Our Users Say</h2>
+                    <p class="text-[#4B5563] text-[12px]">Trusted by thousands of users</p>
+                </div>
+                <div>
+                    <div class="flex justify-center space-x-[20px] mt-[45px]">
+                        <div class="h-[131px] w-[506.67px] bg-[#FFFFFF] shadow-xs">
+                            <div class="flex space-x-10 ml-[18px] mx-[17px]">
+                                <img src="what our user's say/sarah johnson (2).png" alt="">
+                                <div>
+                                    <h2>sarah jhonson</h2>
+                                    <div>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="p-3">Medical made it so easy to find medicines during emergency situations, Highly recommended!</p>
+                        </div>
+                        <div class="h-[131px] w-[506.67px] bg-[#FFFFFF] shadow-xs">
+                            <div class="flex space-x-10 ml-[18px] mx-[17px]">
+                                <img src="what our user's say/sarah johnson.png" alt="">
+                                <div>
+                                    <h2>sarah jhonson</h2>
+                                    <div>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="p-3">Medical made it so easy to find medicines during emergency situations, Highly recommended!</p>
+                        </div>
+                        <div class="h-[131px] w-[506.67px] bg-[#FFFFFF] shadow-xs">
+                            <div class="flex space-x-10 ml-[18px] mx-[17px]">
+                                <img src="what our user's say/sarah johnson (3).png" alt="">
+                                <div>
+                                    <h2>sarah jhonson</h2>
+                                    <div>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                        <span class="text-[#FACC15]">&#9734;</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="p-3">Medical made it so easy to find medicines during emergency situations, Highly recommended!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+     </section>
+    </main>
+    <footer class="h-[350px] w-full bg-[#4B5563] mt-[100px]">
+        <div class="h-[229px] mx-w-[1580px] mx-auto container pt-[80px] flex space-x-[200px] justify-between">
+            <div class="space-y-[20px]">
+                <h3 class="text-[16px] text-[#FFFFFF] ">Medical</h3>
+                <button class="text-[#9CA3AF] text-[14px] text-start">Finding healthcare services made simple</button>
+                <div class="flex space-x-10">
+                    <a href=""><img src="footer/facebook.png" alt=""></a>
+                    <a href=""><img src="footer/twetter.png" alt=""></a>
+                    <a href=""><img src="footer/insta.png" alt=""></a>
+                </div>
+            </div>
+            <div class="space-y-[20px]">
+                <h3 class="text-[16px] text-[#FFFFFF] ">Services</h3>
+                <div class="flex flex-col">
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Find Medicines</button>
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Emergency Servicess</button>
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Health Tips</button>
+                </div>
+            </div>
+            <div class="space-y-[20px]">
+                <h3 class="text-[16px] text-[#FFFFFF] ">Company</h3>
+                <div class="flex flex-col">
+                    <button class="text-[#9CA3AF] text-[14px] text-start">About Us</button>
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Careers</button>
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Contact Us</button>
+                    <button class="text-[#9CA3AF] text-[14px] text-start">Privacy Policy</button>
+                </div>
+            </div>
+            <div class="space-y-[20px]">
+                <h3 class="text-[16px] text-[#FFFFFF] ">Download App</h3>
+                <div class="space-x-5">
+                    <a href=""><img src="footer/google paly.png" alt=""></a>
+                    <a href=""><img src="footer/app store.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+        <hr class="my-[40px] w-[1560px] opacity-30 mx-auto">
+        <div class="text-center text-[12px]  text-[#9CA3AFs]">
+            <p>&copy; 2025 Joybordhan Sarkar. All rights reserved</p>
+        </div>
+     </footer>
+</body>
+</html>
